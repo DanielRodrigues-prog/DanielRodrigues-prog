@@ -14,9 +14,9 @@ I turn raw data into decision-ready dashboards, reliable pipelines, and clear bu
 `SQL` · `Power BI` · `DAX` · `Power Query` · `Python` · `Azure` · `Microsoft Fabric` · `Spark` · `Azure Databricks` · `ETL/ELT` · `Git`
 
 ### Featured projects
-- **[Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition)** — ML model that classifies emotion from voice (MFCC, chroma, mel-spectrogram features; ~83% test accuracy) with a Streamlit interface.
-- **[LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND)** — React interface for real-time audio/video transcription and synchronized captions, built for accessibility with Associação do Amor Inclusivo (AAI).
-- **[FinOps.Core](https://github.com/DanielRodrigues-prog/FinOps.Core)** — Scalable payment-processing service designed for Open Finance ecosystems (C#/.NET).
+- **[Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition)** — ML web app that classifies 8 emotions from voice audio (MFCC/chroma/RMS features, Random Forest + GridSearchCV) behind a Flask REST API.
+- **[LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND)** — React interface for automatic transcription and synchronized captions, built for accessibility with Associação do Amor Inclusivo (AAI).
+- **[FinOps.Core](https://github.com/DanielRodrigues-prog/FinOps.Core)** — Scalable payment-processing service designed for Open Finance ecosystems (C#/.NET, layered architecture).
 
 ### Let's connect
 - **LinkedIn:** https://www.linkedin.com/in/daniel-rodrigues-10305b239/
