@@ -1,24 +1,36 @@
-# Daniel Rodrigues
+![Daniel Rodrigues — Data & Analytics Engineering](assets/profile-header.svg)
 
-## Data Analyst | BI & Analytics Engineering
+**Data & Analytics Engineering | Computer Engineering Student | Industrial Data & Automation**
 
-I turn raw data into decision-ready dashboards, reliable pipelines, and clear business insight. Based in **Sorocaba, Brazil**, with advanced English — **open to international remote contractor roles and to relocation with sponsorship**.
+I build reproducible data pipelines, analytics models and dashboards that turn operational data into useful decisions. My background combines experience with SAP, process automation and BI in industrial environments with Computer Engineering studies in Sorocaba, Brazil.
 
-### What I do
-- **BI & dashboards:** Power BI (DAX, Power Query), data modeling, KPI design, and executive reporting
-- **Data & pipelines:** SQL, Python, ETL/ELT, data quality, and analytics engineering workflows
-- **Cloud & modern data stack:** Microsoft Azure, Microsoft Fabric, Apache Spark, Azure Databricks
-- **Applied AI/ML:** Python modeling and AI-assisted products where they solve a real business problem
+Open to junior and associate opportunities in data, analytics engineering, BI and automation, including international remote contractor roles and relocation with sponsorship. Advanced English.
 
-### Core stack
-`SQL` · `Power BI` · `DAX` · `Power Query` · `Python` · `Azure` · `Microsoft Fabric` · `Spark` · `Azure Databricks` · `ETL/ELT` · `Git`
+## GitHub at a glance
 
-### Featured projects
-- **[Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition)** — ML web app that classifies 8 emotions from voice audio (MFCC/chroma/RMS features, Random Forest + GridSearchCV) behind a Flask REST API.
-- **[LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND)** — React interface for automatic transcription and synchronized captions, built for accessibility with Associação do Amor Inclusivo (AAI).
-- **[FinOps.Core](https://github.com/DanielRodrigues-prog/FinOps.Core)** — Scalable payment-processing service designed for Open Finance ecosystems (C#/.NET, layered architecture).
+![Public GitHub snapshot: 106 unique commits, 10 original public repositories, 2 tested data labs. Python 4, JavaScript 1, C# 1, HTML 1 by primary repository language](assets/profile-stats.svg)
 
-### Let's connect
-- **LinkedIn:** https://www.linkedin.com/in/daniel-rodrigues-10305b239/
+The cards are a dated snapshot of public repository data; for current daily activity, see the native contribution calendar on my profile.
+
+## Featured data projects
+
+| Project | Engineering focus | Verified results |
+|---|---|---|
+| [Eventline · Lakehouse Observatory](https://github.com/DanielRodrigues-prog/eventline-lakehouse-observability) | Incremental CDC, Bronze/Silver/Gold, data contracts, replay safety, SQL marts, Parquet | 17,926 synthetic deliveries; 691 duplicates suppressed; 197 quarantined; full reconciliation passed |
+| [StockPulse · Inventory Risk](https://github.com/DanielRodrigues-prog/stockpulse-inventory-risk) | Industrial inventory, FEFO, SQL, validation, scenario analysis, interactive BI | 65,700 valid synthetic events; 101,160 policy-day records; zero inventory balance violations; 8 paired scenarios |
+| [Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition) | Audio feature extraction and ML classification with Python and Flask | Model and application code |
+| [LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND) | React application for automatic transcription and synchronized captions | Accessibility-focused project |
+
+The two data labs use synthetic data, were developed with AI coding assistance, and include reproducible tests, architecture documentation and interactive dashboards. No employer data is used.
+
+## Technical toolkit
+- **Data engineering:** SQL, Python, ETL/ELT, data modeling, data quality, Git
+- **Analytics & BI:** Power BI, DAX, Power Query, Tableau, Excel
+- **Cloud & big data knowledge:** Azure, Microsoft Fabric, Apache Spark, Azure Databricks
+- **ERP & automation:** SAP, VBA, Power Automate, n8n, UiPath
+
+## Connect
 - **Email:** danielrodriguesete@gmail.com
-- **Location:** Sorocaba, Brazil · Open to international remote work and relocation with sponsorship
+- [LinkedIn](https://www.linkedin.com/in/daniel-rodrigues-10305b239/)
+- Sorocaba, São Paulo, Brazil
+- English: advanced
