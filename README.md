@@ -17,7 +17,7 @@ The cards are a dated snapshot of public repository data; for current daily acti
 | Project | Engineering focus | Verified results |
 |---|---|---|
 | [Eventline · Lakehouse Observatory](https://github.com/DanielRodrigues-prog/eventline-lakehouse-observability) | Incremental CDC, Bronze/Silver/Gold, Azure SQL, replay safety, SQL marts, Parquet | Local: 17,926 synthetic deliveries; Azure SQL smoke reconciled exactly. [Live Azure dashboard](https://eventline-portfolio-web-hbe7cahtdycvhuap.chilecentral-01.azurewebsites.net/) |
-| [StockPulse · Inventory Risk](https://github.com/DanielRodrigues-prog/stockpulse-inventory-risk) | Industrial inventory, FEFO, SQL, validation, local Scenario Studio, interactive BI | 65,700 valid synthetic events; 101,160 policy-day records; zero inventory balance violations; 8 paired scenarios |
+| [StockPulse · Inventory Risk](https://github.com/DanielRodrigues-prog/stockpulse-inventory-risk) | Industrial inventory, FEFO, SQL, validation, local Scenario Studio, interactive BI | 65,700 valid synthetic events; 101,160 policy-day records; zero inventory balance violations; 8 paired scenarios. [Live Azure dashboard](https://eventline-portfolio-web-hbe7cahtdycvhuap.chilecentral-01.azurewebsites.net/stockpulse/) |
 | [Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition) | Audio feature extraction and ML classification with Python and Flask | Model and application code |
 | [LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND) | React application for automatic transcription and synchronized captions | Accessibility-focused project |
 
