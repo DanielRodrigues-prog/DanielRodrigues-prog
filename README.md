@@ -21,7 +21,7 @@ The cards are a dated snapshot of public repository data; for current daily acti
 | [Voice Emotion Recognition](https://github.com/DanielRodrigues-prog/Voice-Emotion-Recognition) | Audio feature extraction and ML classification with Python and Flask | Model and application code |
 | [LegendIA Frontend](https://github.com/DanielRodrigues-prog/LegendIA-FRONTEND) | React application for automatic transcription and synchronized captions | Accessibility-focused project |
 
-The two data labs use synthetic data, were developed with AI coding assistance, and include reproducible tests, architecture documentation and interactive dashboards. No employer data is used.
+The two data labs use synthetic data and include reproducible tests, architecture documentation and interactive dashboards. No employer data is used.
 
 ## Technical toolkit
 - **Data engineering:** SQL, Python, ETL/ELT, data modeling, data quality, Git
